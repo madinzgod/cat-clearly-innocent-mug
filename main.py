@@ -3,8 +3,8 @@
 
 Writes one square 1024x1024 picture: a house cat sitting calmly beside a
 freshly knocked-over coffee mug, coffee spilled, wearing total innocence.
-Version 3: storybook grey-and-white cat, halo of morning light, smug
-innocent smile, striped mug spilling a glossy puddle that points at it.
+Version 4: silver tabby under interrogation light, huge innocent eyes
+locked on camera, white mug still splashing, paw prints behind it.
 """
 import os
 import shutil
